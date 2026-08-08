@@ -44,8 +44,14 @@ There are also useful videos available on YouTube.
 
 a popular one is : https://youtu.be/45MIykWJ-C4?si=oewwFPZjyP5Puvuj
 
+this is the colors of the triangle by default , you can change them as you want ! :
+
+
+<img width="781" height="822" alt="Screenshot 2026-08-08 220155" src="https://github.com/user-attachments/assets/a9f0a7a1-75f6-46ac-9e45-75ecddc70e26" />
+ 
 
 
 
 
+i hope you like it :)
 good luck in your journey bro !! 
